@@ -1,0 +1,7 @@
+experimento,algoritmo,tiempo_ms,memoria_mb,resultado
+P2_BFS,BFS_Dirigido,5.000,14.651,Media=3.098176
+P2_BFS,BFS_NoDirigido,8.008,28.006,Media=2.475973
+P3_CFC,Kosaraju,22.518,29.279,CFCs=12248
+P3_CFC,Tarjan,15.017,14.651,CFCs=12248
+P6_Coloracion,Greedy_Basico,6.510,28.006,Colores=77
+P6_Coloracion,Welsh_Powell,11.509,28.006,Colores=73
